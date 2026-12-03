@@ -91,3 +91,11 @@ th[scope=row]{font-size:12px;color:var(--ink)}
 .generation-card{display:flex}.generation-card video{border-radius:0}
 
 #cloud-section{display:none!important}
+
+/* hero buttons with icons, "coming soon" state, teaser video */
+.paper-actions .button{display:inline-flex;align-items:center;gap:8px}
+.ico{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.button.soon{cursor:default;color:var(--muted);border-style:dashed}.button.soon:hover{transform:none;background:rgba(255,255,255,.03);border-color:#3a5247}
+.button.soon em{font-style:normal;font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:var(--g1);border:1px solid rgba(184,240,138,.35);border-radius:999px;padding:2px 8px}
+.teaser{margin:44px auto 0;max-width:980px}.teaser video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000;box-shadow:0 30px 80px -30px rgba(0,0,0,.7)}
+@media(max-width:760px){.teaser{margin-top:28px}.teaser video{border-radius:10px}}
